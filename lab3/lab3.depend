@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1772777749 source:e:\compailer design\mid\lab\lab3\main.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	<cctype>
+
